@@ -14,22 +14,22 @@
 https://publicagentshare.github.io/cmcc_contacts/
 ```
 
-本地预览需通过 HTTP 打开（页面要读取 `data/` 下的 JSON）：
+本地预览需通过 HTTP 打开（页面要读取 `` 下的 JSON）：
 
 ```bash
 python -m http.server 8000
 # 浏览器访问 http://localhost:8000
 ```
 
-**直接下载**：`data/` 目录下三种格式任选。
+**直接下载**： 目录下三种格式任选。
 
 | 文件 | 格式 | 适用场景 |
 | :-- | :-- | :-- |
-| `data/contacts.xlsx` | Excel | 带筛选、冻结首行，日常办公首选 |
-| `data/contacts.csv` | CSV（UTF-8 BOM） | Excel / WPS / 数据库 / 脚本导入 |
-| `data/contacts.json` | JSON 对象数组 | 程序读取，字段名见下表 |
-| `data/contacts.min.json` | JSON（字段表 + 二维数组） | 网页端加载，体积更小 |
-| `data/summary.json` | JSON | 省 → 分公司 → 人数的层级索引 |
+| `contacts.xlsx` | Excel | 带筛选、冻结首行，日常办公首选 |
+| `contacts.csv` | CSV（UTF-8 BOM） | Excel / WPS / 数据库 / 脚本导入 |
+| `contacts.json` | JSON 对象数组 | 程序读取，字段名见下表 |
+| `contacts.min.json` | JSON（字段表 + 二维数组） | 网页端加载，体积更小 |
+| `summary.json` | JSON | 省 → 分公司 → 人数的层级索引 |
 
 ## 数据字段
 
@@ -56,12 +56,11 @@ cmcc_contacts/
 ├── index.html              可搜索的查阅页（GitHub Pages 入口）
 ├── README.md
 ├── robots.txt
-└── data/
-    ├── contacts.xlsx
-    ├── contacts.csv
-    ├── contacts.json
-    ├── contacts.min.json
-    └── summary.json
+├── contacts.xlsx
+├── contacts.csv
+├── contacts.json
+├── contacts.min.json
+└── summary.json
 ```
 
 ## 使用须知
