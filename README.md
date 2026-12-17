@@ -11,7 +11,7 @@
 启用方式：仓库 `Settings → Pages → Build and deployment → Source` 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存后访问
 
 ```
-https://publicagentshare.github.io/cmcc_contacts/
+https://cmccagents.github.io/cmcc_contacts/
 ```
 
 本地预览需通过 HTTP 打开（页面要读取 `` 下的 JSON）：
